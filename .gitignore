@@ -40,7 +40,14 @@ logs/
 # Локальний контекст AI-асистента (не є частиною курсової)
 CLAUDE.md
 
+# Ярлики Windows (не частина проєкту)
+*.lnk
+
 # ===== ОС =====
 Thumbs.db
 desktop.ini
 .DS_Store
+
+# Чернетки записки (у репозиторії лише PDF)
+Documentation/*.docx
+Documentation/~$*
